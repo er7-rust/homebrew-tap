@@ -1,8 +1,7 @@
 class Er7 < Formula
   desc "Read, query, normalize, and fake HL7 v2 messages in the ER7 encoding"
   homepage "https://er7-rust.github.io/"
-  url "https://github.com/er7-rust/er7-rust/archive/refs/tags/er7-cli-v0.1.0.tar.gz"
-  sha256 "b54b8c0e4db4da8da4cfa4e00fb6be39a442f3d72d21c7ead244cfc5e5da20cc"
+  version "0.1.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -12,12 +11,31 @@ class Er7 < Formula
     "OGL-UK-3.0",
     "CC-BY-SA-4.0",
   ]
-  head "https://github.com/er7-rust/er7-rust.git", branch: "main"
 
-  depends_on "rust" => :build
+  on_macos do
+    on_arm do
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.1.0/er7-0.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d2c95fa2f12e13982656af6756e31ca75fe371c8d226ec993ef25a25dfc18673"
+    end
+    on_intel do
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.1.0/er7-0.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "86674658769eb8119f838798de67319ceb50a8e25ac7088d707d7631f505de91"
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.1.0/er7-0.1.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d2f4ca0985d5d5dd0afeb1123256d9a65b0b9814e4cc533b964f343d0885ed04"
+    end
+    on_intel do
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.1.0/er7-0.1.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "09e4d15847d6149c8d2f30eb6cabe8b87307c3fa3d1473ad09737d066c42d609"
+    end
+  end
 
   def install
-    system "cargo", "install", *std_cargo_args(path: "er7-cli")
+    bin.install "er7"
   end
 
   test do
