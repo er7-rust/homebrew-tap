@@ -1,7 +1,7 @@
 class Er7 < Formula
   desc "Read, query, normalize, and fake HL7 v2 messages in the ER7 encoding"
   homepage "https://er7-rust.github.io/"
-  version "0.1.0"
+  version "0.2.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
@@ -14,23 +14,23 @@ class Er7 < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.1.0/er7-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d2c95fa2f12e13982656af6756e31ca75fe371c8d226ec993ef25a25dfc18673"
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.2.0/er7-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "1aecaf3991105316d1b2db335324a5bfe8256db819983cb3d21fa47c5ea988e3"
     end
     on_intel do
-      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.1.0/er7-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "86674658769eb8119f838798de67319ceb50a8e25ac7088d707d7631f505de91"
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.2.0/er7-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "371687eb5a094b53a5ca437409e8854462aba81fb4ca010118d3aae1f0ed96db"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.1.0/er7-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d2f4ca0985d5d5dd0afeb1123256d9a65b0b9814e4cc533b964f343d0885ed04"
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.2.0/er7-0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "03a0ffe67928196a7638bffa457b7a825fc7cce18f4080d33de2d59638af51ff"
     end
     on_intel do
-      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.1.0/er7-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "09e4d15847d6149c8d2f30eb6cabe8b87307c3fa3d1473ad09737d066c42d609"
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.2.0/er7-0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "edbb12f3140f6fedd8d835bf6336ab0eb7761b0dcf63548e0336dd6ba66c6c85"
     end
   end
 
