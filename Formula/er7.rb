@@ -12,6 +12,14 @@ class Er7 < Formula
     "CC-BY-SA-4.0",
   ]
 
+  bottle do
+    root_url "https://github.com/er7-rust/homebrew-tap/releases/download/er7-0.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "484ea344db984a00fd14120c74b035dea96415433faaf68f90074b4bb26b88c4"
+    sha256 cellar: :any_skip_relocation, big_sur:       "21f965ca196aaf07c469ea19cbd92b2060389a5431e82850b6200a3c7411b4c6"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "d737aee0a9f1104f5b7013abf1b406495495bb23b98a7a5173682056eb2be043"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "943159094c2e1e9427558fa599a6d1ca80b7884eee418b9b67d7365b6039dc5d"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.2.0/er7-0.2.0-aarch64-apple-darwin.tar.gz"
