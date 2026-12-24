@@ -1,7 +1,6 @@
 class Er7 < Formula
   desc "Read, query, normalize, and fake HL7 v2 messages in the ER7 encoding"
   homepage "https://er7-rust.github.io/"
-  version "0.2.0"
   license any_of: [
     "MIT",
     "Apache-2.0",
