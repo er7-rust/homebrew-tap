@@ -14,10 +14,10 @@ class Er7 < Formula
 
   bottle do
     root_url "https://github.com/er7-rust/homebrew-tap/releases/download/er7-0.2.0"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "484ea344db984a00fd14120c74b035dea96415433faaf68f90074b4bb26b88c4"
-    sha256 cellar: :any_skip_relocation, big_sur:       "21f965ca196aaf07c469ea19cbd92b2060389a5431e82850b6200a3c7411b4c6"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "d737aee0a9f1104f5b7013abf1b406495495bb23b98a7a5173682056eb2be043"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "943159094c2e1e9427558fa599a6d1ca80b7884eee418b9b67d7365b6039dc5d"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "f7a1aeb4397023f404e67d2eab6a5076fd9c673bac7987f0a4c8a60d55551acc"
+    sha256 cellar: :any_skip_relocation, big_sur:       "dd2b4ff638f57557059c68e01af57b75f52aa93376fc7b8b34b63a74b2de7521"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "4296156dec41a229638671e7b703bc2bc5c36599c5874df47e554c27fab26753"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "de3a4c783bfcf4def0371fcfa32e34d5ef82d23e249008a70091a5c2ffd48c4a"
   end
 
   on_macos do
