@@ -12,32 +12,32 @@ class Er7 < Formula
   ]
 
   bottle do
-    root_url "https://github.com/er7-rust/homebrew-tap/releases/download/er7-0.4.0"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "3ffd197d3dfaff58b83772835ffb54d835d9c3a7a798a78c41931f472f07eadf"
-    sha256 cellar: :any_skip_relocation, big_sur:       "a95c3388890074eba3611475dd2097317d13d2d2e756fc8dd565b12fd43f3961"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "7276d635cf20c4775bb1fc51aa4b6f1f8497672b4354c325ccc3ad5bd9676f5b"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "ae39bf20a54f629fe4b3ae7613ade8a70b18dd1a3cea4916239b75ac86a5e0dd"
+    root_url "https://github.com/er7-rust/homebrew-tap/releases/download/er7-0.4.1"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "49e4f09a1cde794ad46c990931bf6e815f3dd8f11f38e265e328a53c2a4939cf"
+    sha256 cellar: :any_skip_relocation, big_sur:       "876fe3feb6a32a359fefce9bd711e885dc86ea4958c68052549e138f2d0967b8"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "ad2a5e56f2c8371d70daeb71f4a0295e7da241c6077a11f014823dbab767bbff"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "3998fa1696abeb0476e628364d9f5f727a0a498ea592cdafb685e3445458cc87"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.4.0/er7-0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9dc8f800475c9b8cb992db572064b3670eb0e7a0646b0c3277f229f0f60fda67"
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.4.1/er7-0.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "2c17601eca9ed046a3a419873569931b949619ca05129330c2417d18e4dee406"
     end
     on_intel do
-      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.4.0/er7-0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "75ff56cd6aab1193b9d1a3387d9bac9c9e332b631a396094d433f27c19bc14ec"
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.4.1/er7-0.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "b1c5fec8ec21e83a66f21aa3c1940ecdbe77c0741f285a0dd63829d989401b85"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.4.0/er7-0.4.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "67e9f4693fa61ab8bd300bfa6761df7bbd107868715846de0c158ed8d7144c7f"
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.4.1/er7-0.4.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "640f698fee1f335fb142a6bd19fc43ded930f8175b85007f970616783f37d56a"
     end
     on_intel do
-      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.4.0/er7-0.4.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a3b6f63cc9f382628d6e75e8a4d2550b84781987002c5e0b68b1f2dc98b41223"
+      url "https://github.com/er7-rust/er7-rust/releases/download/er7-cli-v0.4.1/er7-0.4.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "3cdb0af1bc113f590e3f50958d59e498042e877f6c2d162f88b58d9d000cbb48"
     end
   end
 
